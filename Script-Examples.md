@@ -41,3 +41,14 @@ config.flatten().each { name, value ->
     println name.padRight(40) + value
 }
 ```
+
+
+Save example domain instance with Grails4
+
+```groovy
+ExampleDomainClass.withTransaction {
+        ExampleDomainClass example = ExampleDomainClass.get(1)
+        example.active = true
+        example.save(flush:true)
+    }
+```
