@@ -42,6 +42,10 @@ config.flatten().each { name, value ->
 }
 ```
 
+Print all config values as a tree to the console
+```groovy
+console.dir config
+```
 
 Save example domain instance with Grails4
 
